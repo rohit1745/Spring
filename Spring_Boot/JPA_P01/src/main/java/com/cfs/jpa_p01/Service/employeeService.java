@@ -11,5 +11,8 @@ public interface employeeService {
     List<employee> getAllEmployees();
     employee getEmployeeId(Integer id);
     employee updateEmployee(Integer id , employee employee);
-     void deleteEmployee(Integer id);
+
+    void deleteEmployee(Integer id);
+
+
 }
