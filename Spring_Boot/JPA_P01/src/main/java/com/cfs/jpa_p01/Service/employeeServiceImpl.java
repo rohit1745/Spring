@@ -5,7 +5,6 @@ import com.cfs.jpa_p01.entity.employee;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import javax.naming.Name;
 import java.util.List;
 @Service
 public class employeeServiceImpl implements employeeService {
@@ -46,7 +45,12 @@ public class employeeServiceImpl implements employeeService {
     }
 
     @Override
-    public void deleteEmployee(Integer id) {
+    public employee deleteEmployee(Integer id) {
+        employee exsitingEmployee = employeeRepo.findById(id)
+                .orElseThrow(()->new RuntimeException("Employee is not find id="+id));
 
+        employeeRepo.delete(exsitingEmployee);
+
+        return exsitingEmployee;
     }
 }
