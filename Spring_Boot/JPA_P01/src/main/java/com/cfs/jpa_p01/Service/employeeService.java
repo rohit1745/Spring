@@ -12,7 +12,7 @@ public interface employeeService {
     employee getEmployeeId(Integer id);
     employee updateEmployee(Integer id , employee employee);
 
-    void deleteEmployee(Integer id);
+    employee deleteEmployee(Integer id);
 
 
 }
