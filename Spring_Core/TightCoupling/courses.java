@@ -1,4 +1,6 @@
 package TightCoupling;
 
-public class courses {
+public interface  courses {
+    void start();
+
 }
