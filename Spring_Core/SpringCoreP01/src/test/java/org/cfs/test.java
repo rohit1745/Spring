@@ -11,8 +11,8 @@ public class test {
 
 
         //getting Student obj
-//        Student std =Context.getBean(Student.class);
-//        std.Learn();
+        Student std =Context.getBean(Student.class);
+       std.Learn();
 
 
 

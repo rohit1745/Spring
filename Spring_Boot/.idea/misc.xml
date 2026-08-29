@@ -4,7 +4,9 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/pom.xml" />
+        <option value="$PROJECT_DIR$/JPA_P01/pom.xml" />
+        <option value="$PROJECT_DIR$/SpringBootP01/pom.xml" />
+        <option value="$PROJECT_DIR$/Movie_Management/pom.xml" />
       </list>
     </option>
   </component>

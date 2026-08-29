@@ -1,4 +1,4 @@
-package Coupling;
+package Coupling; //Loose Coupling
 
 public class Test {
     public static void main(String[] args) {
