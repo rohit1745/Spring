@@ -10,6 +10,9 @@ public class movie {
     private Integer year;
     private String language;
 
+    public movie(){
+
+    }
 
     public long getId() {
         return id;

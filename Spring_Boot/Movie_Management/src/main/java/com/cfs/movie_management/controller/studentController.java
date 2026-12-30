@@ -40,11 +40,6 @@ public class studentController {
     }
 
 
-    @GetMapping("/search")
-    public List<movie> searchByMovieName(@RequestParam String name)
-    {
-        return movieService.searchByName(name);
-    }
 
     @PostMapping
     public List<movie> save()

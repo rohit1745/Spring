@@ -1,6 +1,7 @@
 package com.cfs.movie_management.repo;
 
 import com.cfs.movie_management.model.movie;
+import com.sun.source.tree.NewArrayTree;
 import jakarta.annotation.PostConstruct;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -32,6 +33,7 @@ public class MovieRepository {
 
     public List<movie> getAllMovies()
     {
+
         return new ArrayList<>(movieDB.values());
 
     }
@@ -67,6 +69,32 @@ public class MovieRepository {
            }
        }
        return movieList;
+    }
+
+    public List<movie> movieByYear(int year)
+    {
+        List<movie> movieList = new ArrayList<>();
+        for(movie collection: movieDB.values())
+        {
+            if(collection.getYear()==year)
+                {
+                movieList.add(collection);
+                }
+        }
+        return movieList;
+    }
+
+    public List<movie> movieByRating(int rating)
+    {
+        List<movie> movieList = new ArrayList<>();
+        for (movie collection: movieDB.values())
+            {
+            if(collection.getRating()==rating)
+            {
+                movieList.add(collection);
+            }
+            }
+        return movieList;
     }
 
 
